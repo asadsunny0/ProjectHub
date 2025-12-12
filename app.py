@@ -149,7 +149,6 @@ st.markdown("""
         <p>🔐 <strong>How it works:</strong> Your password is hashed using SHA-256, 
         then used to encrypt messages with XOR cipher. 
         Only someone with the correct password can decrypt your messages!</p>
-        <p style='font-size: 0.9em;'>Keep your password safe and share it only with your crush! 💕</p>
     </div>
 """, unsafe_allow_html=True)
 
